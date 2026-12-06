@@ -50,7 +50,7 @@ License of UwView: PolyForm Internal Use 1.0.0, free for personal and internal b
 
 ### UwDiff (in the same bucket)
 
-Compare two files or two folders in any format or encoding — the sister tool [UwDiff](https://github.com/amru195704/UwDiff) is in this bucket too, with the `uvd` command. **Current version: 2.0.0 “Fixed Star”** — [release notes](https://github.com/amru195704/UwDiff/releases/tag/v2.0.0)
+Compare two files or two folders in any format or encoding — the sister tool [UwDiff](https://github.com/amru195704/UwDiff) is in this bucket too, with the `uvd` command. **Current version: 2.0.1 “Fixed Star”** — [release notes](https://github.com/amru195704/UwDiff/releases/tag/v2.0.1)
 
 - Text compared line by line with the order kept (unified diff); CSV, TSV and Excel matched by key columns, even when the row order differs
 - Inside 7 compressed formats and the text of Word, Excel and PDF files; UTF-8, Shift-JIS, EUC-JP and UTF-16 detected automatically
@@ -121,7 +121,7 @@ UwView のライセンス: PolyForm Internal Use 1.0.0（個人利用・企業�
 
 ### UwDiff（同じ bucket）
 
-2つのファイル・2つのフォルダを、形式や文字コードを問わず比べる姉妹ツール [UwDiff](https://github.com/amru195704/UwDiff) も、この bucket から入れられます（`uvd` コマンドつき）。**現在の版: 2.0.0「Fixed Star」** — [リリースノート](https://github.com/amru195704/UwDiff/releases/tag/v2.0.0)
+2つのファイル・2つのフォルダを、形式や文字コードを問わず比べる姉妹ツール [UwDiff](https://github.com/amru195704/UwDiff) も、この bucket から入れられます（`uvd` コマンドつき）。**現在の版: 2.0.1「Fixed Star」** — [リリースノート](https://github.com/amru195704/UwDiff/releases/tag/v2.0.1)
 
 - テキストは行の並びを保って比べ（unified diff）、CSV・TSV・Excel はキー列で照合します（行の順番が違ってもよい）
 - 圧縮 7 形式の中身と Word・Excel・PDF の文字も比べ、UTF-8・Shift-JIS・EUC-JP・UTF-16 を自動判定します
